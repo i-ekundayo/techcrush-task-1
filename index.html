@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini Homes</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/9f9aef36e1.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header
+      class="pt-2.5 lg:pt-8 lg:pb-3 flex justify-center header"
+    >
+      <div class="w-9/10 flex items-center justify-between">
+        <div><img src="./images/mobile-logo.png" alt="logo" /></div>
+        <nav>
+          <ul class="hidden lg:flex header__links">
+            <li class="header__link active flex items-start justify-center gap-2.5 p-2.5 cursor-pointer"><span>Home</span class="border border-red-500"> <span>.</span></li>
+            <li class="header__link p-2.5 cursor-pointer">Gallery</li>
+            <li class="header__link p-2.5 cursor-pointer">Facilities</li>
+            <li class="header__link p-2.5 cursor-pointer">Location</li>
+            <li class="header__link p-2.5 cursor-pointer">Booking</li>
+            <li class="header__link p-2.5 cursor-pointer">FAQ</li>
+          </ul>
+        </nav>
+        <div class="lg:hidden menu cursor-pointer">
+          <img src="./images/Menu.png" alt="menu" />
+        </div>
+        <button class="hidden px-[26px] py-3 lg:block header__button cursor-pointer">Book now</button>
+      </div>  
+    </header>
+
+    <!-- Hero Section -->
+    <section class="grid grid-cols lg:grid-cols-2 pt-12 lg:pt-3.5 m-auto gap-8 lg:gap-0 hero__container">
+      <!-- Hero content -->
+      <div
+        class="w-9/10 lg:w-full lg:px-16 max-w-4xl lg:mt-[10%] flex flex-col grow gap-4 lg:gap-5 hero__content m-auto"
+      >
+        <!-- Ratings -->
+        <div class="flex flex-wrap gap-5 justify-between ratings">
+          <div class="py-1.5 pl-2 pr-4 flex gap-3 rating rating__airbnb">
+            <img
+              src="./images/logo-airbnb.png"
+              class="w-10 h-10"
+              alt="airbnb"
+            />
+            <div class="rating__content">
+              <p class="text-xs font-bold rating__type">RATED on Airbnb</p>
+              <div class="flex gap-2 rating__starsValue">
+                <div class="flex rating__stars">
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/half-star.svg" class="w-3" alt="star" />
+                </div>
+                <p class="rating__value">4.5/5</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="py-1.5 pl-2 pr-4 flex gap-3 rating rating__tripadvisor">
+            <img
+              src="./images/logo-trip-advisor.png"
+              class="w-10 h-10"
+              alt="tripadvisor"
+            />
+            <div class="rating__content">
+              <p class="text-xs font-bold rating__type">RATED on Tripadvisor</p>
+              <div class="flex gap-2 rating__starsValue">
+                <div class="flex rating__stars">
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                </div>
+                <p class="rating__value">4.9/5</p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="hidden py-1.5 pl-2 pr-4 md:flex gap-3 rating rating__booking"
+          >
+            <img
+              src="./images/logo-booking.com.png"
+              class="w-10 h-10"
+              alt="tripadvisor"
+            />
+            <div class="rating__content">
+              <p class="text-xs font-bold rating__type">RATED on Booking.com</p>
+              <div class="flex gap-2 rating__starsValue">
+                <div class="flex rating__stars">
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                  <img src="./images/star.svg" class="w-3" alt="star" />
+                </div>
+                <p class="rating__value">4.9/5</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Luxury -->
+        <div class="flex flex-col gap-5 items-center lg:items-start luxury">
+          <h1 class="text-5xl text-center lg:text-left font-bold">
+            Luxury Stays, Just One Click Away
+          </h1>
+          <p class="text-center">Book now and experience luxury like never before</p>
+          <button class="flex gap-3">
+            <span>See availability</span><i class="fa-regular fa-calendar"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Images -->
+      <div class="hero__images relative">
+        <div class="absolute hidden lg:flex items-center gap-1 top-2.5 left-2.5">
+          <div class="h-[3px] w-[26px] bg-[#FFFFFF] active-bar"></div>
+          <div class="h-[3px] w-[26px] bg-[#FFFFFF]"></div>
+          <div class="h-[3px] w-[26px] bg-[#FFFFFF]"></div>
+        </div>
+        <picture>
+          <source
+            media="(min-width: 1024px)"
+            srcset="./images/desktop-frame.png"
+          />
+          <img
+            src="./images/moblie-frame.png"
+            class="w-full"
+            alt="mobile-frame"
+          />
+        </picture>
+
+        <div class="flex carousel">
+          <div class="rounded-l-xl carousel__btn prev__btn">
+            <i class="fa-solid fa-angle-left"></i>
+          </div>
+          <div class="rounded-r-xl carousel__btn next__btn">
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden lg:block home">
+        <img src="./images/home.svg" alt="home-image" />
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="flex flex-col items-center gallery__container">
+      <div class="w-9/10 mt-15 lg:my-20 flex flex-col items-center gap-8 lg:gap-15 ">
+        <div class="flex flex-col gap-5 text-center max-w-xl gallery__headlineCopy">
+          <h1 class="text-3xl font-bold gallery__headline">Gallery</h1>
+          <p class="gallery__copy">
+            Explore the serene beauty of Gemini Homes whether it's the minimalist
+            interiors, the surrounding landscapes or the cozy nooks perfect for
+            relaxation.
+          </p>
+        </div>
+  
+        <div class="gallery__images lg:flex gap-2.5">
+          <div>
+            <picture class="gallery__image-1">
+              <source media="(min-width: 1024px)" srcset="./images/desktop-gallery-1.png">
+              <img src="./images/mobile-gallery-1.png" alt="gallery-image-1">
+            </picture>
+          </div>
+          <div class="picture-grid">
+            <picture class="gallery__image-2">
+              <source media="(min-width: 1024px)" srcset="./images/desktop-gallery-2.png">
+              <img src="./images/mobile-gallery-2.png" alt="gallery-image-2">
+            </picture>
+            <picture class="gallery__image-3">
+              <source media="(min-width: 1024px)" srcset="./images/desktop-gallery-3.png">
+              <img src="./images/mobile-gallery-3.png" alt="gallery-image-3">
+            </picture>
+            <div class="flex lg:flex-col gap-2.5 gallery__image-4and5">
+              <picture class="gallery__image-4 grow">
+                <source media="(min-width: 1024px)" srcset="./images/desktop-gallery-4.png">
+                <img src="./images/mobile-gallery-4.png" alt="gallery-image-4">
+              </picture>
+              <picture class="gallery__image-5">
+                <source media="(min-width: 1024px)" srcset="./images/desktop-gallery-5.png">
+                <img src="./images/mobile-gallery-5.png" alt="gallery-image-5">
+                <div class="vector"><img src="./images/Vector.svg" alt="vector-image"></div>
+              </picture>
+            </div>
+          </div> 
+        </div>
+      </div> 
+    </section>
+
+    <!-- Facilities Sectionn -->
+    <section class="py-20 lg:py-16 flex flex-col justify-center items-center text-center gap-20 lg:gap-10 facilities__container">
+      <div class="w-9/10 lg:w-auto flex flex-col gap-5 max-w-xl facilities__headlineCopy">
+        <h1 class="text-3xl font-bold facilities__headline">Facilities</h1>
+        <p class="facilities__copy">From the comfort of your space, get all the facilities and more to make your stay memorable</p>
+      </div>
+
+      <div class="w-9/10 lg:w-auto grid grid-cols-3 lg:grid-cols-1 gap-5 lg:gap-15 facilities">
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-7 ">
+          <div class="facility">
+            <img src="./images/Wifi.svg" alt="wifi">
+            <p>Wifi</p>
+          </div>
+          <div class="facility">
+            <img src="./images/Air-Conditioner.svg" alt="air-conditioner">
+            <p>Air conditioner</p>
+          </div>
+          <div class="facility">
+            <img src="./images/Garage.svg" alt="garage">
+            <p>Free parking on premises</p>
+          </div>
+          <div class="facility">
+            <img src="./images/Door-Handle.svg" alt="door-handle">
+            <p>Self check-in</p>
+          </div>
+          <div class="facility">
+            <img src="./images/Washing-Machine.svg" alt="washing-machine">
+            <p>Laundromat</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-7 ">
+          <div class="facility">
+            <img src="./images/bx_football.svg" alt="football">
+            <p>Football Field</p>
+          </div>
+          <div class="facility">
+            <img src="./images/Shampoo.svg" alt="shampoo">
+            <p>Toiletries</p>
+          </div>
+          <div class="facility">
+            <img src="./images/map_grocery-or-supermarket.svg" alt="grocery">
+            <p>Supermarket</p>
+          </div>
+          <div class="facility">
+            <img src="./images/icon-park_tv.svg" alt="television">
+            <p>Smart TV (Netflix...)</p>
+          </div>
+          <div class="facility">
+            <img src="./images/arcticons_tennis.svg" alt="tennis">
+            <p>Tennis Court</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-7 ">
+          <div class="facility">
+            <img src="./images/Bathtub.svg" alt="bathtub">
+            <p>Shower</p>
+          </div>
+          <div class="facility">
+            <img src="./images/Iron.svg" alt="iron">
+            <p>Iron</p>
+          </div>
+          <div class="facility">
+            <img src="./images/Towel.png" alt="towel">
+            <p>Towel</p>
+          </div>
+          <div class="facility">
+            <img src="./images/healthicons_discharge-lounge-outline.svg" alt="rooftop">
+            <p>Rooftop Lounge</p>
+          </div>
+          <div class="facility">
+            <img src="./images/mdi_security-camera.svg" alt="">
+            <p>24hrs Security</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
